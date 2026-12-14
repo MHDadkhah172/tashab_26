@@ -1,0 +1,1 @@
+Optional: put variable WOFF2 fonts named Vazirmatn.woff2 and Estedad.woff2 here. Official sources: https://github.com/rastikerdar/vazirmatn and https://github.com/aminabedi68/Estedad . No remote fonts are loaded.
