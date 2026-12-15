@@ -1,13 +1,16 @@
-/* فقط مقادیر داخل کوتیشن را تغییر دهید. مسیرها نسبت به index.html هستند. */
+
+/* فقط مقادیر داخل کوتیشن را تغییر دهید. */
+
 window.SITE = {
   name: 'تقابل آتش و آب',
-  logo: 'images/logo.png', // لوگو را با همین نام در پوشه images قرار دهید؛ در غیر این صورت خالی بگذارید.
+  logo: 'images/logo.png',
+
   social: {
-    instagram: 'https://www.instagram.com/tashab_mina?utm_source=qr&igsh=MWpibHFxOHJmZHQ4Zg==',
+    instagram: 'https://www.instagram.com/tashab_mina/',
     telegram: 'https://t.me/tashab_mina',
-    eitaa: 'https://eitaa.com/tashab_mina
-'
+    eitaa: 'https://eitaa.com/tashab_mina'
   },
+
   gallery: [
     { title: "دیس پلوخوری طرح سنتی", category: 'plate', image: 'images/gallery/1.webp' },
     { title: "دیوارکوب شخصی‌سازی شده", category: 'plate', image: 'images/gallery/2.webp' },
@@ -18,10 +21,9 @@ window.SITE = {
     { title: "لیوان شکوفه‌ای", category: 'plate', image: 'images/gallery/7.webp' },
     { title: "بشقاب طرح سنتی", category: 'plate', image: 'images/gallery/8.webp' },
     { title: "شکلات‌خوری طرح بهار", category: 'plate', image: 'images/gallery/9.webp' },
-    { title: "شکلات‌خوبی و گزخوری طرح سنتی", category: 'plate', image: 'images/gallery/10.webp' },
-    { title: "فنجون و زیرفنجونی طرح سنتی", category: 'plate', image: 'images/gallery/11.webp' },
-],
-  designs: {
-    // نمونه: 'plate-traditional-turquoise': ['images/designs/design-01.jpg','images/designs/design-02.jpg']
-  }
+    { title: "شکلات‌خوری و گزخوری طرح سنتی", category: 'plate', image: 'images/gallery/10.webp' },
+    { title: "فنجون و زیرفنجونی طرح سنتی", category: 'plate', image: 'images/gallery/11.webp' }
+  ],
+
+  designs: {}
 };
