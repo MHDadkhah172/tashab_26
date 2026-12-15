@@ -3,9 +3,10 @@ window.SITE = {
   name: 'تقابل آتش و آب',
   logo: 'images/logo.png', // لوگو را با همین نام در پوشه images قرار دهید؛ در غیر این صورت خالی بگذارید.
   social: {
-    instagram: '',
-    telegram: '',
-    eitaa: ''
+    instagram: 'https://www.instagram.com/tashab_mina?utm_source=qr&igsh=MWpibHFxOHJmZHQ4Zg==',
+    telegram: 'https://t.me/tashab_mina',
+    eitaa: 'https://eitaa.com/tashab_mina
+'
   },
   gallery: [
     { title: "دیس پلوخوری طرح سنتی", category: 'plate', image: 'images/gallery/1.webp' },
